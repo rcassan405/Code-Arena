@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Estadísticas acumuladas de aciertos por lenguaje o tema.
 - Las preguntas sin respuesta por tiempo se añaden al repaso.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Tarjetas de recuerdo activo, filtrado por materia y revisión específica de errores.
