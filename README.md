@@ -3,7 +3,7 @@
 Pon a prueba tus conocimientos de Java, JavaScript, SQL y desarrollo web mediante retos explicados.
 
 ## Funciones
- - 15 retos originales sobre Java, JavaScript, SQL y web.
+ - 30 retos originales sobre Java, JavaScript, SQL y web.
  - Filtros, orden aleatorio y correcciones razonadas.
  - Seguimiento de puntuación y mejor resultado local.
 
@@ -15,3 +15,9 @@ Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Dep
 
 ## Tecnología
 HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
+
+## Novedades v2
+
+- 30 preguntas de Java, JavaScript, SQL y web.
+- Repaso inteligente de errores anteriores y contador de racha.
+- Informe de resultados exportable y atajos de respuesta.
