@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Tarjetas de recuerdo activo, filtrado por materia y revisión específica de errores.
+
+## Versión 5
+
+Plan de repaso por errores y acceso directo a tarjetas de cada materia; 12 retos adicionales.
+
+Biblioteca de hasta 12 espacios locales: Perfiles de estudio, estadísticas y errores; inicia una sesión nueva al restaurar. Carga y deshacer carga.
